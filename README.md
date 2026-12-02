@@ -31,6 +31,8 @@ git clone https://github.com/kozshimizu/agy-prompt-kagami "$HOME\.gemini\config\
 agy plugin install https://github.com/kozshimizu/agy-prompt-kagami
 ```
 
+On Windows, if `agy plugin install` fails with an `Access is denied` rename error, close the Antigravity app first and run the command again.
+
 ## Usage
 
 Run `/prompt-kagami` in any Antigravity workspace:

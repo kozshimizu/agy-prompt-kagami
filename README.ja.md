@@ -31,6 +31,8 @@ git clone https://github.com/kozshimizu/agy-prompt-kagami "$HOME\.gemini\config\
 agy plugin install https://github.com/kozshimizu/agy-prompt-kagami
 ```
 
+Windows で `agy plugin install` が `Access is denied` で失敗する場合は、Antigravity アプリを一度終了してから実行してください。
+
 ## 使い方
 
 分析したいワークスペースで `/prompt-kagami` を実行します。
