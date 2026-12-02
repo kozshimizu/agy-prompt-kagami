@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128" role="img" aria-label="Prompt Kagami">
+  <defs>
+    <linearGradient id="kagami-ring" x1="16" y1="16" x2="112" y2="112" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#38bdf8" />
+      <stop offset="50%" stop-color="#6366f1" />
+      <stop offset="100%" stop-color="#a855f7" />
+    </linearGradient>
+    <linearGradient id="kagami-glass" x1="28" y1="24" x2="100" y2="104" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#e0f2fe" stop-opacity="0.92" />
+      <stop offset="100%" stop-color="#c7d2fe" stop-opacity="0.55" />
+    </linearGradient>
+  </defs>
+  <circle cx="64" cy="64" r="46" fill="url(#kagami-glass)" stroke="url(#kagami-ring)" stroke-width="10" />
+  <circle cx="64" cy="64" r="34" fill="none" stroke="#1e293b" stroke-opacity="0.22" stroke-width="2" />
+  <path d="M44 48 L56 36 M40 64 L68 36" stroke="#ffffff" stroke-width="5" stroke-linecap="round" stroke-opacity="0.88" />
+  <path d="M52 72 L60 80 L78 58" fill="none" stroke="#1e293b" stroke-width="6.5" stroke-linecap="round" stroke-linejoin="round" />
+</svg>

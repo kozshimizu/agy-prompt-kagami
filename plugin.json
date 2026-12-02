@@ -1,0 +1,14 @@
+{
+  "name": "agy-prompt-kagami",
+  "displayName": "Prompt Kagami",
+  "version": "0.1.0",
+  "logo": "assets/logo.svg",
+  "homepage": "https://github.com/kozshimizu/agy-prompt-kagami",
+  "repository": "https://github.com/kozshimizu/agy-prompt-kagami",
+  "description": "Zero-dependency local analytics plugin for Google Antigravity that inspects workspace conversation transcripts read-only and outputs a Markdown report and zero-CDN single-file HTML dashboard of your AI steering patterns.",
+  "suggestedPrompts": [
+    "/prompt-kagami Analyze my AI steering patterns for this workspace",
+    "/prompt-kagami --lang ja --out ./memo/kagami",
+    "/prompt-kagami --split-date 2026-11-15"
+  ]
+}
