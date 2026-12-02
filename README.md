@@ -6,6 +6,8 @@ A local, read-only Antigravity plugin that turns your workspace chat transcripts
 
 No scores. No grading. Just a mirror of how you steer AI.
 
+![Prompt Kagami Dashboard](./assets/dashboard.png)
+
 ## Use Cases
 
 - **Personal reflection:** See whether you lean toward upfront design or fast one-shot execution, and how your habits shifted over the last 30 days.
